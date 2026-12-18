@@ -10,35 +10,49 @@ Both participants are assumed to have accepted the foundational rules, including
 
 **Original question:** Why is there something rather than nothing?
 
+**Locked definition:** Merriam-Webster defines *why* as asking for a cause, reason or purpose. These meanings must not be interchanged during the debate.
+
 **Examiner:** Substitute our agreed definition of nothing into your question.
 
 **Interlocutor:** Why does something exist rather than there being a complete absence of everything that exists?
 
-**Examiner:** Are you claiming that nothing previously existed as a physical state?
+**Examiner:** Which meaning of *why* are you using: cause, reason or purpose?
 
-**Interlocutor:** Yes.
+**Interlocutor:** I mean a cause.
+
+**Examiner:** Is the question “Why does anything exist at all?” asking a different question, or restating the same question about existence?
+
+**Interlocutor:** It restates the same question.
+
+**Examiner:** Have you established that existence itself began and requires a cause, rather than merely asking whether it has one?
+
+**Interlocutor:** No.
+
+**Examiner:** Are you claiming that nothing previously occurred?
+
+**Interlocutor:** Yes, in my proposed explanation.
 
 **Examiner:** Can nothing possess physical properties, a location or a duration under our agreed definition?
 
 **Interlocutor:** No.
 
-**Examiner:** What evidence establishes that such a state previously occurred?
+**Examiner:** Have you established that existence emerged from nothing?
 
-**Interlocutor:** None.
+**Interlocutor:** No.
 
 **Examiner:** Then what have you actually established?
 
-**Interlocutor:** That something exists. I have not established that it emerged from nothing.
+**Interlocutor:** That something exists. I have not established that existence began, emerged from nothing, or requires a cause.
 
-**Correct classification:** Existence; unverified origin hypothesis.
+**Correct classification:** Existence; unanswered question about its cause.
 
-**Corrected claim:** Something exists, but emergence from nothing has not been established.
+**Corrected claim:** Something exists. Whether existence itself has or requires a cause remains unestablished.
 
-**Debate outcome:** The assertion of a prior state of nothingness is unsupported. The original philosophical question remains open if it asks why anything exists at all, without claiming that nothing was a previous physical state.
+**Debate outcome:** Existence has been established. The necessity of an explanation for existence itself has not. Rephrasing “Why is there something rather than nothing?” as “Why does anything exist at all?” does not resolve the question or establish that existence began, requires a cause, or has a purpose.
 
-**Educational lesson:** A question about existence must be distinguished from an unsupported claim about its origin.
+**Educational lesson:** Asking *why* is not proof that a cause, reason or purpose exists. If the questioner intends a mechanism, ask how; if a cause, ask what caused existence; if a purpose, ask what purpose existence serves. Each asserted explanation requires its own justification. A question alone makes no claim requiring forfeiture.
 
-Source: [Stanford Encyclopedia of Philosophy — Nothingness](https://plato.stanford.edu/entries/nothingness/).
+Sources: [Merriam-Webster — Why](https://www.merriam-webster.com/dictionary/why); [Merriam-Webster — How](https://www.merriam-webster.com/dictionary/how); [Stanford Encyclopedia of Philosophy — Nothingness](https://plato.stanford.edu/entries/nothingness/).
 
 ## Example 2 — God created the universe from nothing
 
@@ -240,7 +254,7 @@ Source: [David Tong — Cosmology: The Expanding Universe, section 1.2](https://
 
 | Example | Original claim | Correct classification | Outcome |
 | --- | --- | --- | --- |
-| 1 | Existence emerged from nothing | Existence; origin hypothesis | Unsupported premise |
+| 1 | Why does anything exist? / Existence requires a cause | Existence; unanswered question about its cause | Necessity of explanation unestablished |
 | 2 | God created everything from nothing | Metaphysical hypothesis | Contradiction if God existed during the claimed absence of all existence; narrower claim unverified |
 | 3 | Matter is fundamentally destroyed | Physical transformation | Original fundamental claim conceded |
 | 4 | Quantum particles emerge from nothing | Quantum field behavior | Equivocation exposed |
